@@ -1,0 +1,7 @@
+[
+  { "name": "Bread", "price": 30 },
+  { "name": "Milk", "price": 25 },
+  { "name": "Eggs", "price": 6 },
+  { "name": "Sugar 1kg", "price": 45 },
+  { "name": "Tea 250g", "price": 110 }
+]
